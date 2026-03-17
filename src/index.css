@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Roboto", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Montserrat", sans-serif;
+  
+  --color-dominant-pink: #fff5f7;
+  --color-secondary-1: #ffe4e9;
+  --color-secondary-2: #ffd1dc;
+  --color-secondary-muted: #8a6d71;
+  --color-accent-pink: #ff8fa3;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-stone-800 font-sans;
+  }
+  
+  h1, h2, h3, h4 {
+    @apply font-display;
+  }
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Roboto:wght@300;400;500&display=swap');
